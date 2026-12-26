@@ -22,5 +22,7 @@ npx github:TosunDebug/linelapse path/to/file
 ### AI agents
 
 - [agent-continuity](https://github.com/TosunDebug/agent-continuity) keeps parallel workers from overwriting each other's tasks.
+- [Opus 5.6 and Sonnet 5.6 guide](https://github.com/TosunDebug/opus-5-6-sonnet-5-6-guide) sets up Claude Code with a main agent and subagents, in English and Turkish.
+- [GPT-6.3 Astra and GPT-6.2 Sol guide](https://github.com/TosunDebug/gpt-6-3-astra-6-2-sol-guide) does the same for Codex.
 
 Bug reports are welcome in each repository's issues. I use AI assistance in this work.
