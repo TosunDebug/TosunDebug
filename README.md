@@ -1,11 +1,11 @@
 I build small developer tools that run on your own machine.
 
-[![linelapse replaying the history of a Python file](https://raw.githubusercontent.com/TosunDebug/linelapse/main/docs/demo.gif)](https://tosundebug.github.io/linelapse/)
+[![linelapse replaying the history of a repository as a map of files](https://raw.githubusercontent.com/TosunDebug/linelapse/main/docs/demo.webp)](https://tosundebug.github.io/linelapse/)
 
-**[linelapse](https://github.com/TosunDebug/linelapse)** replays the git history of one file in your browser and shows which lines came from commits signed by an AI agent. [Try the live demo](https://tosundebug.github.io/linelapse/), or run it on your own file:
+**[linelapse](https://github.com/TosunDebug/linelapse)** replays the git history of a repository, or of one file, in your browser and shows which lines came from commits signed by an AI agent. [Try the live demo](https://tosundebug.github.io/linelapse/), or run it inside one of your repositories:
 
 ```sh
-npx github:TosunDebug/linelapse path/to/file
+npx github:TosunDebug/linelapse
 ```
 
 ### Testing
