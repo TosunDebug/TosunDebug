@@ -1,6 +1,8 @@
 # Muhammed Tosun · [Webboss](https://www.webboss.com.tr)
 
-Webboss’ta web uygulamalarını test etmek ve kod değişikliklerini incelemek için araçlar geliştiriyorum. Kaybolan bir kaydı yakalayan Playwright testiyle başlayabilir veya tarayıcıda bir deponun geçmişini gezebilirsiniz.
+Webboss’ta **Laravel, PHP ve JavaScript ile SaaS ürünleri** geliştiriyorum. Spor teknolojileri alanındaki projelerimden [SporlaKal](https://www.sporlakal.com), ölçüm sonuçlarına göre spor dalı seçimine yardımcı oluyor. [Spor Asistan](https://www.sporasistan.com) ise kulüplerin sporcu gelişimini takip etmesini sağlıyor.
+
+Geliştiriciler için açık kaynak araçlar da yayımlıyorum. [Laravel ContractGuard](https://github.com/TosunDebug/laravel-contractguard), Blade formlarını uygulamanızın rotalarıyla karşılaştırır. Aşağıda FlowProof ve linelapse’i de deneyebilirsiniz.
 
 [**Linelapse demosu**](https://tosundebug.github.io/linelapse/) · [**npm’de FlowProof**](https://www.npmjs.com/package/@tosundebug/flowproof) · [English](https://github.com/TosunDebug/TosunDebug/blob/main/README.md)
 
