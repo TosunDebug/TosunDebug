@@ -2,9 +2,15 @@
 
 I build **SaaS products with Laravel, PHP and JavaScript** at Webboss. My work in sports technology includes [SporlaKal](https://www.sporlakal.com), which uses measurements to guide sports choices, and [Spor Asistan](https://www.sporasistan.com), which helps clubs track athletes’ development.
 
-I also publish open-source tools for developers. [Laravel ContractGuard](https://github.com/TosunDebug/laravel-contractguard) checks Blade forms against your routes. FlowProof and linelapse are two more tools you can try below.
+I maintain [Laravel ContractGuard](https://github.com/TosunDebug/laravel-contractguard) to catch broken form routes in Blade templates, [FlowProof](https://github.com/TosunDebug/flowproof) to check that saved data survives a reload, and [linelapse](https://github.com/TosunDebug/linelapse) to replay Git history.
 
 [**Try the linelapse demo**](https://tosundebug.github.io/linelapse/) · [**FlowProof on npm**](https://www.npmjs.com/package/@tosundebug/flowproof) · [Türkçe](https://github.com/TosunDebug/TosunDebug/blob/main/README.tr.md)
+
+## Selected merged pull requests
+
+- [Laravel IDE Helper](https://github.com/barryvdh/laravel-ide-helper/pull/1824) marks database-generated columns as read-only.
+- [Laravel Debugbar](https://github.com/fruitcake/laravel-debugbar/pull/2127) keeps the query count stable when it collects the same data twice.
+- [dependency-cruiser](https://github.com/sverweij/dependency-cruiser/pull/1151) preserves UTF-8 characters split across chunks of command-line output.
 
 ## Did the save actually work?
 
@@ -25,18 +31,18 @@ npm --prefix flowproof-demo test
 
 [![linelapse replaying the history of a repository as a map of files](https://raw.githubusercontent.com/TosunDebug/linelapse/main/docs/demo.webp)](https://tosundebug.github.io/linelapse/)
 
-[linelapse](https://github.com/TosunDebug/linelapse) replays a repository's history in your browser. [Open a single file](https://tosundebug.github.io/linelapse/file.html) to follow the changes line by line. To try it in a local repository you trust, run `npx github:TosunDebug/linelapse`.
+[linelapse](https://github.com/TosunDebug/linelapse) replays a repository's history in your browser. [Open a single file](https://tosundebug.github.io/linelapse/file.html) to follow the changes line by line. To try it in a local repository you trust, run [`npx linelapse`](https://www.npmjs.com/package/linelapse).
 
 ## More tools
 
 | When you want to… | Start here |
 | --- | --- |
-| Check which Git state produced a JUnit or TAP report | [Test Evidence](https://github.com/TosunDebug/test-evidence) |
-| Catch invalid CSV values and duplicate keys before import | [Import Preflight](https://github.com/TosunDebug/import-preflight) |
+| Check which Git state produced a JUnit or TAP report | [Test Evidence](https://github.com/TosunDebug/test-evidence) · [npm](https://www.npmjs.com/package/@tosundebug/test-evidence) |
+| Catch invalid CSV values and duplicate keys before import | [Import Preflight](https://github.com/TosunDebug/import-preflight) · [npm](https://www.npmjs.com/package/@tosundebug/import-preflight) |
 | Find Blade forms with missing routes or the wrong HTTP method | [Laravel ContractGuard](https://github.com/TosunDebug/laravel-contractguard) |
-| Measure video brightness, detail and frame cadence locally | [Vision Ready](https://github.com/TosunDebug/vision-ready) · alpha |
+| Measure video brightness, detail and frame cadence locally | [Vision Ready](https://github.com/TosunDebug/vision-ready) · [npm](https://www.npmjs.com/package/@tosundebug/vision-ready) · `alpha` |
 | Coordinate tasks across parallel workers | [Agent Continuity](https://github.com/TosunDebug/agent-continuity) |
-| See how many copies of each MCP server are running | [MCP Carpool](https://github.com/TosunDebug/mcp-carpool) · source preview |
+| See how many copies of each MCP server are running | [MCP Carpool](https://github.com/TosunDebug/mcp-carpool) · [npm](https://www.npmjs.com/package/mcp-carpool) |
 
 **Bilingual setup guides** · [Codex](https://github.com/TosunDebug/gpt-6-3-astra-6-2-sol-guide) · [Claude Code](https://github.com/TosunDebug/opus-5-6-sonnet-5-6-guide)
 
