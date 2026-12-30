@@ -19,7 +19,7 @@ I maintain [Laravel ContractGuard](https://github.com/TosunDebug/laravel-contrac
 Start in a fresh Node.js 24 project. The demo creates a new `flowproof-demo` directory and needs port 4173 free by default.
 
 ```sh
-npm install --save-dev @tosundebug/flowproof@0.5.0 @playwright/test@1.66.1
+npm install --save-dev @tosundebug/flowproof@0.6.0 @playwright/test@1.66.1
 npm exec --no -- flowproof-contracts init --demo
 npm exec --no -- playwright install chromium
 npm --prefix flowproof-demo test
@@ -47,5 +47,7 @@ npm --prefix flowproof-demo test
 **Bilingual setup guides** · [Codex](https://github.com/TosunDebug/gpt-6-3-astra-6-2-sol-guide) · [Claude Code](https://github.com/TosunDebug/opus-5-6-sonnet-5-6-guide)
 
 If something breaks, open an issue in the relevant repository with a small example, your versions and the expected result. Please remove any private data. I use AI assistance in this work.
+
+Guides for these tools and their paid companions are at [tools.webboss.com.tr](https://tools.webboss.com.tr). Sales are not open yet.
 
 [Webboss](https://www.webboss.com.tr) · [SporlaKal](https://www.sporlakal.com) · [Spor Asistan](https://www.sporasistan.com) · Instagram [@webboss](https://www.instagram.com/webboss/) / [@sporlakal_](https://www.instagram.com/sporlakal_/)

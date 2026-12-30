@@ -19,7 +19,7 @@ Geliştirdiğim açık kaynak araçlardan [Laravel ContractGuard](https://github
 Yeni bir Node.js 24 projesinde başlayın. Demo yeni bir `flowproof-demo` dizini oluşturur. Varsayılan ayarlarda 4173 numaralı port boş olmalıdır.
 
 ```sh
-npm install --save-dev @tosundebug/flowproof@0.5.0 @playwright/test@1.66.1
+npm install --save-dev @tosundebug/flowproof@0.6.0 @playwright/test@1.66.1
 npm exec --no -- flowproof-contracts init --demo
 npm exec --no -- playwright install chromium
 npm --prefix flowproof-demo test
@@ -47,5 +47,7 @@ npm --prefix flowproof-demo test
 **İki dilli kurulum rehberleri** · [Codex](https://github.com/TosunDebug/gpt-6-3-astra-6-2-sol-guide) · [Claude Code](https://github.com/TosunDebug/opus-5-6-sonnet-5-6-guide)
 
 Sorun yaşarsanız ilgili depoda küçük bir örnek, kullandığınız sürümler ve beklediğiniz sonuçla birlikte bir hata kaydı açabilirsiniz. Lütfen özel verileri çıkarın. Çalışmalarımda yapay zekâ desteği kullanıyorum.
+
+Bu araçların rehberleri ve ücretli tamamlayıcıları [tools.webboss.com.tr](https://tools.webboss.com.tr/tr) adresinde. Satış henüz açılmadı.
 
 [Webboss](https://www.webboss.com.tr) · [SporlaKal](https://www.sporlakal.com) · [Spor Asistan](https://www.sporasistan.com) · Instagram [@webboss](https://www.instagram.com/webboss/) / [@sporlakal_](https://www.instagram.com/sporlakal_/)
